@@ -1,4 +1,4 @@
-# DOMAIN-WILDCARD: 412
+# DOMAIN-WILDCARD: 413
 DOMAIN-WILDCARD,*-ad-sign.byteimg.com
 DOMAIN-WILDCARD,*-ad.a.yximgs.com
 DOMAIN-WILDCARD,*-applog.fqnovel.com
@@ -390,6 +390,7 @@ DOMAIN-WILDCARD,util-*.simply-hentai.com
 DOMAIN-WILDCARD,v*-ad.video.yximgs.com
 DOMAIN-WILDCARD,v*.denakop.com
 DOMAIN-WILDCARD,valentine.xhamster.*
+DOMAIN-WILDCARD,vitals-prod-*.run.app
 DOMAIN-WILDCARD,w*.*skwai.com
 DOMAIN-WILDCARD,weblogger-wss.cool*cloud.com
 DOMAIN-WILDCARD,widgets.*.webengage.com
