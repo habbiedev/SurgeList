@@ -1,16 +1,15 @@
 #########################################
 # Sukka's Ruleset - CDN Domains
-# Last Updated: 2026-12-05T16:16:06.338Z
-# Size: 4704
+# Last Updated: 2026-12-17T15:29:00.687Z
+# Size: 4703
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains object storage and static assets CDN domains.
 #
-# $content-hash-v1$:qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s$
+# $content-hash-v1$:8hWworXUeN3u-Ba3Rl1jjkG5FSD6ULtqKpbQvPOx9DA$
 #########################################
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 0x0.st
 eep.io
 .esm.sh
@@ -4716,17 +4715,16 @@ net-fe-static-assets.network-controller.svc.ui.com
 s3-figma-force-client-reloads-production.figma.com
 #########################################
 # Sukka's Ruleset - Large Files Hosting Domains
-# Last Updated: 2026-12-08T07:34:27.372Z
-# Size: 1972
+# Last Updated: 2026-12-17T15:29:00.698Z
+# Size: 1971
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains domains for software updating & large file hosting.
 #
-# $content-hash-v1$:gC8BcWdvLb2wL2-jpatxgZ97ALxsIAmedM_-YIRRBpY$
+# $content-hash-v1$:Vli5jWic-dCzvaaRBhBzYaG_3U2hNDm6qrAzI0o4clg$
 #########################################
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .gcr.io
 ghp.ci
 .k8s.io
